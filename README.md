@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Currently Working on: Ariadne<br>⭐ Best at: Web Dev<br>My name is Ronit Singh, Class of 2028 at TJHSST. I want to learn AI, ML, and Web dev
+🔭 Currently Working on: Null Editor<br>⭐ Best at: Web Dev<br>My name is Ronit Singh, Class of 2028 at TJHSST. I want to learn AI, ML, and Web dev
 
 
 ## 🌐 Socials:
